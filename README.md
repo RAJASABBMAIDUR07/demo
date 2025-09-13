@@ -1,2 +1,2 @@
 # demo
- this is demo gitandgithub class 
+ this is demo gitandgithub class. 
